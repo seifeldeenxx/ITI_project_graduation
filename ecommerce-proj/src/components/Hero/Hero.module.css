@@ -1,0 +1,24 @@
+.heroBg{
+    background-color: #F8F9FA;
+    height: 80vh;
+}
+
+.btnPrimary {
+  background: #061b5e;
+  color: rgb(255, 255, 255);
+}
+
+.btnPrimary:hover {
+  background: rgb(50, 115, 212);
+  color: rgb(255, 255, 255);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: black;
+}
+
+.btnSecondary:hover {
+  background: #e5e7eb;
+  color: black;
+}
