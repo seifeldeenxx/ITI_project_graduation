@@ -25,3 +25,17 @@ Aura Store is a modern, responsive e-commerce web application built with React. 
 
 ### API
 - **Fake Store API**: A free  API providing realistic e-commerce product data.
+
+## Screenshots
+
+### Home Page
+- ![Home Page](./screenshots/home.png)
+
+### Shop Page
+- ![Shop Page](./screenshots/shop.png)
+
+### Product Details Page
+- ![Product Details Page](./screenshots/product-details.png)
+
+### About Page
+- ![About Page](./screenshots/about.png)
